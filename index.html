@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>滑县印象 · 中原古韵</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== 导航栏 ===== -->
+  <nav id="navbar">
+    <div class="nav-logo">滑县印象</div>
+    <ul class="nav-links">
+      <li><a href="#home">印象首页</a></li>
+      <li><a href="#culture">文化解码</a></li>
+      <li><a href="#explore">探访实录</a></li>
+      <li><a href="#products">风物档案</a></li>
+      <li><a href="#map">互动地图</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <!-- ===== 1. 印象首页 ===== -->
+  <section id="home" class="hero-section">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/video/hero-bg.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">中原腹地 · 千年古县</p>
+      <h1 class="hero-title">滑 县 印 象</h1>
+      <p class="hero-desc">大运河畔，木版年画里藏着时光，道口烧鸡飘香万里</p>
+      <a href="#culture" class="hero-btn">开始探索 <i class="fas fa-arrow-down"></i></a>
+    </div>
+    <!-- 浮动数据条 -->
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num">3000+</span><span class="stat-label">年历史</span></div>
+      <div class="stat-item"><span class="stat-num">6</span><span class="stat-label">项国家级非遗</span></div>
+      <div class="stat-item"><span class="stat-num">1814</span><span class="stat-label">平方公里</span></div>
+    </div>
+  </section>
+
+  <!-- ===== 2. 文化解码 ===== -->
+  <section id="culture" class="culture-section">
+    <div class="section-header">
+      <span class="section-tag">CULTURE</span>
+      <h2 class="section-title">文化解码</h2>
+      <p class="section-subtitle">千年底蕴，一脉相承</p>
+    </div>
+
+    <div class="culture-grid">
+      <!-- 卡片1: 木版年画 -->
+      <div class="culture-card card-large">
+        <div class="card-img-wrap">
+          <img src="assets/images/culture-nianhua.jpg" alt="滑县木版年画" />
+          <div class="card-img-overlay"></div>
+        </div>
+        <div class="card-body">
+          <span class="card-badge">国家级非遗</span>
+          <h3>木版年画</h3>
+          <p>滑县木版年画始于明代，以线条粗犷、色彩浓烈著称，是中原地区最具代表性的民间艺术之一。每一幅年画背后，都凝聚着匠人对美好生活的祈愿。</p>
+          <a href="#" class="card-link">了解更多 <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- 卡片2: 大运河 -->
+      <div class="culture-card">
+        <div class="card-img-wrap">
+          <img src="assets/images/culture-canal.jpg" alt="大运河滑县段" />
+          <div class="card-img-overlay"></div>
+        </div>
+        <div class="card-body">
+          <span class="card-badge">世界遗产</span>
+          <h3>大运河滑县段</h3>
+          <p>卫河（永济渠）穿境而过，见证了隋唐以来的漕运繁华，两岸古镇遗韵犹存。</p>
+        </div>
+      </div>
+
+      <!-- 卡片3: 戏曲文化 -->
+      <div class="culture-card">
+        <div class="card-img-wrap">
+          <img src="assets/images/culture-opera.jpg" alt="滑县戏曲" />
+          <div class="card-img-overlay"></div>
+        </div>
+        <div class="card-body">
+          <span class="card-badge">活态传承</span>
+          <h3>戏曲之乡</h3>
+          <p>大平调、大弦戏等稀有剧种在此薪火相传，庙会之上锣鼓喧天，古韵犹响。</p>
+        </div>
+      </div>
+
+      <!-- 卡片4: 明福寺塔 -->
+      <div class="culture-card">
+        <div class="card-img-wrap">
+          <img src="assets/images/culture-pagoda.jpg" alt="明福寺塔" />
+          <div class="card-img-overlay"></div>
+        </div>
+        <div class="card-body">
+          <span class="card-badge">国保单位</span>
+          <h3>明福寺塔</h3>
+          <p>始建于唐，七级密檐式砖塔巍然矗立，是滑县千年文脉的地标见证。</p>
+        </div>
+      </div>
+
+      <!-- 卡片5: 庙会民俗 -->
+      <div class="culture-card">
+        <div class="card-img-wrap">
+          <img src="assets/images/culture-templefair.jpg" alt="滑县庙会" />
+          <div class="card-img-overlay"></div>
+        </div>
+        <div class="card-body">
+          <span class="card-badge">民俗瑰宝</span>
+          <h3>古庙会</h3>
+          <p>道口古庙会绵延数百年，每年正月人潮涌动，舞龙舞狮、社火表演热闹非凡。</p>
+        </div>
+      </div>
+
+      <!-- 卡片6: 欧阳书院 -->
+      <div class="culture-card">
+        <div class="card-img-wrap">
+          <img src="assets/images/culture-ouyang.jpg" alt="欧阳书院" />
+          <div class="card-img-overlay"></div>
+        </div>
+        <div class="card-body">
+          <span class="card-badge">文脉赓续</span>
+          <h3>欧阳书院</h3>
+          <p>北宋名臣欧阳修曾于此讲学，书院遗风至今仍激励着滑县学子。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. 探访实录 ===== -->
+  <section id="explore" class="explore-section">
+    <div class="section-header">
+      <span class="section-tag">EXPLORE</span>
+      <h2 class="section-title">探访实录</h2>
+      <p class="section-subtitle">行走在滑县，每一步都是故事</p>
+    </div>
+
+    <div class="explore-timeline">
+      <!-- 探访1 -->
+      <div class="timeline-item">
+        <div class="timeline-img">
+          <img src="assets/images/explore-daokou.jpg" alt="道口古镇" />
+        </div>
+        <div class="timeline-content">
+          <span class="timeline-date"><i class="far fa-calendar-alt"></i> 第一站</span>
+          <h3>道口古镇漫步</h3>
+          <p>沿卫河两岸的老街缓步而行，青砖灰瓦间是运河商埠的昔日繁华。老茶馆、旧票号、古码头，每一处都写满了故事。</p>
+          <div class="timeline-tags">
+            <span>古街</span><span>运河</span><span>建筑</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 探访2 -->
+      <div class="timeline-item reverse">
+        <div class="timeline-img">
+          <img src="assets/images/explore-workshop.jpg" alt="年画作坊" />
+        </div>
+        <div class="timeline-content">
+          <span class="timeline-date"><i class="far fa-calendar-alt"></i> 第二站</span>
+          <h3>年画作坊寻访</h3>
+          <p>走进慈周寨的年画作坊，看老艺人刻版、上色、印制，一道道工序承载着数百年的匠心。手指拂过画面，仿佛触摸到时间的纹理。</p>
+          <div class="timeline-tags">
+            <span>非遗</span><span>手作</span><span>年画</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 探访3 -->
+      <div class="timeline-item">
+        <div class="timeline-img">
+          <img src="assets/images/explore-night.jpg" alt="道口庙会夜景" />
+        </div>
+        <div class="timeline-content">
+          <span class="timeline-date"><i class="far fa-calendar-alt"></i> 第三站</span>
+          <h3>庙会夜游</h3>
+          <p>夜幕降临，道口古庙会华灯初上。火龙翻腾、锣鼓震天，小吃摊前烟火缭绕，这是最原汁原味的中原年味儿。</p>
+          <div class="timeline-tags">
+            <span>庙会</span><span>夜景</span><span>年味</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 探访4 -->
+      <div class="timeline-item reverse">
+        <div class="timeline-img">
+          <img src="assets/images/explore-pagoda.jpg" alt="明福寺塔" />
+        </div>
+        <div class="timeline-content">
+          <span class="timeline-date"><i class="far fa-calendar-alt"></i> 第四站</span>
+          <h3>明福寺塔登临</h3>
+          <p>夕阳斜照，古塔披金。拾级而上，俯瞰滑州大地，千年风物尽收眼底，耳畔仿佛传来梵音低唱。</p>
+          <div class="timeline-tags">
+            <span>古塔</span><span>夕阳</span><span>俯瞰</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. 风物档案 ===== -->
+  <section id="products" class="products-section">
+    <div class="section-header">
+      <span class="section-tag">SPECIALTIES</span>
+      <h2 class="section-title">风物档案</h2>
+      <p class="section-subtitle">舌尖与指尖上的滑县</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- 风物1: 道口烧鸡 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="assets/images/product-chicken.jpg" alt="道口烧鸡" />
+          <span class="product-badge">中华名吃</span>
+        </div>
+        <div class="product-info">
+          <h3>道口烧鸡</h3>
+          <p>始创于清顺治年间，与北京烤鸭、金华火腿齐名。秘制老汤文火慢炖，色泽鲜亮、肉质酥烂，骨肉分离而不失形。</p>
+          <div class="product-meta">
+            <span><i class="fas fa-utensils"></i> 美食</span>
+            <span><i class="fas fa-history"></i> 300余年</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 风物2: 滑县木版年画 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="assets/images/product-nianhua.jpg" alt="滑县木版年画" />
+          <span class="product-badge">国家级非遗</span>
+        </div>
+        <div class="product-info">
+          <h3>木版年画</h3>
+          <p>以梨木为版、矿物为色，线条刚劲有力、色彩对比强烈。全手工制作，每一幅都是独一无二的艺术品。</p>
+          <div class="product-meta">
+            <span><i class="fas fa-palette"></i> 手工艺</span>
+            <span><i class="fas fa-history"></i> 明代至今</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 风物3: 牛屯火烧 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="assets/images/product-huoshao.jpg" alt="牛屯火烧" />
+          <span class="product-badge">地方名吃</span>
+        </div>
+        <div class="product-info">
+          <h3>牛屯火烧</h3>
+          <p>外焦里嫩、层次分明，是滑县独具特色的传统面食。趁热咬一口，满嘴麦香与油香，是最朴实的家乡味道。</p>
+          <div class="product-meta">
+            <span><i class="fas fa-utensils"></i> 美食</span>
+            <span><i class="fas fa-map-marker-alt"></i> 牛屯镇</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 风物4: 滑县大平调 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="assets/images/product-dapingdiao.jpg" alt="大平调" />
+          <span class="product-badge">稀有剧种</span>
+        </div>
+        <div class="product-info">
+          <h3>大平调</h3>
+          <p>唱腔浑厚豪放，场面宏大壮观，是中原大地最接地气的戏曲形式。每逢庙会，戏台之下人山人海。</p>
+          <div class="product-meta">
+            <span><i class="fas fa-music"></i> 戏曲</span>
+            <span><i class="fas fa-history"></i> 500余年</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 风物5: 滑县花生 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="assets/images/product-peanut.jpg" alt="滑县花生" />
+          <span class="product-badge">地理标志</span>
+        </div>
+        <div class="product-info">
+          <h3>滑县花生</h3>
+          <p>黄河冲积平原沙质土壤孕育，粒大饱满、香酥可口，是国家地理标志农产品，榨油炒食皆为佳品。</p>
+          <div class="product-meta">
+            <span><i class="fas fa-seedling"></i> 农产</span>
+            <span><i class="fas fa-award"></i> 地理标志</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 风物6: 滑县烙画 -->
+      <div class="product-card">
+        <div class="product-img">
+          <img src="assets/images/product-laohua.jpg" alt="滑县烙画" />
+          <span class="product-badge">民间绝技</span>
+        </div>
+        <div class="product-info">
+          <h3>烙画技艺</h3>
+          <p>以烙铁为笔、木板为纸，烫出山水花鸟、人物楼台。不施一色，却层次分明，堪称"火针刺绣"。</p>
+          <div class="product-meta">
+            <span><i class="fas fa-palette"></i> 手工艺</span>
+            <span><i class="fas fa-fire"></i> 火艺</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. 互动地图 ===== -->
+  <section id="map" class="map-section">
+    <div class="section-header">
+      <span class="section-tag">MAP</span>
+      <h2 class="section-title">互动地图</h2>
+      <p class="section-subtitle">点击标记，开启你的滑县之旅</p>
+    </div>
+    <div class="map-container">
+      <div class="map-wrapper" id="mapWrapper">
+        <!-- SVG 滑县简略地图 -->
+        <svg viewBox="0 0 800 500" class="map-svg" id="mapSvg">
+          <!-- 滑县轮廓 -->
+          <path d="M250,80 L350,60 L450,70 L550,90 L600,140 L620,220 L600,300 L560,370 L480,410 L380,420 L280,390 L220,330 L200,250 L210,170 Z"
+                fill="#f5e6d3" stroke="#c8a97e" stroke-width="2" class="map-region" />
+          <!-- 卫河 -->
+          <path d="M300,60 L320,120 L340,200 L360,280 L380,350 L400,420"
+                fill="none" stroke="#5b9bd5" stroke-width="3" stroke-dasharray="8,4" class="map-river" />
+          <text x="370" y="230" fill="#5b9bd5" font-size="13" font-family="Noto Sans SC">卫河</text>
+
+          <!-- 标记点 -->
+          <g class="map-marker" data-name="道口古镇" data-desc="运河商埠，烧鸡飘香，古街犹存" data-img="assets/images/map-daokou.jpg">
+            <circle cx="340" cy="180" r="8" fill="#e74c3c" class="marker-dot" />
+            <circle cx="340" cy="180" r="14" fill="none" stroke="#e74c3c" stroke-width="2" class="marker-pulse" />
+            <text x="355" y="185" fill="#333" font-size="12" font-family="Noto Sans SC" font-weight="600">道口古镇</text>
+          </g>
+          <g class="map-marker" data-name="明福寺塔" data-desc="唐代古塔，七级密檐，千年地标" data-img="assets/images/map-pagoda.jpg">
+            <circle cx="400" cy="250" r="8" fill="#e67e22" class="marker-dot" />
+            <circle cx="400" cy="250" r="14" fill="none" stroke="#e67e22" stroke-width="2" class="marker-pulse" />
+            <text x="415" y="255" fill="#333" font-size="12" font-family="Noto Sans SC" font-weight="600">明福寺塔</text>
+          </g>
+          <g class="map-marker" data-name="欧阳书院" data-desc="北宋名臣讲学之地，文脉悠长" data-img="assets/images/map-ouyang.jpg">
+            <circle cx="450" cy="150" r="8" fill="#9b59b6" class="marker-dot" />
+            <circle cx="450" cy="150" r="14" fill="none" stroke="#9b59b6" stroke-width="2" class="marker-pulse" />
+            <text x="465" y="155" fill="#333" font-size="12" font-family="Noto Sans SC" font-weight="600">欧阳书院</text>
+          </g>
+          <g class="map-marker" data-name="慈周寨年画村" data-desc="木版年画传承地，匠心不灭" data-img="assets/images/map-cizhouzhai.jpg">
+            <circle cx="300" cy="300" r="8" fill="#27ae60" class="marker-dot" />
+            <circle cx="300" cy="300" r="14" fill="none" stroke="#27ae60" stroke-width="2" class="marker-pulse" />
+            <text x="220" y="320" fill="#333" font-size="12" font-family="Noto Sans SC" font-weight="600">慈周寨年画村</text>
+          </g>
+          <g class="map-marker" data-name="牛屯镇" data-desc="火烧飘香，小麦之乡" data-img="assets/images/map-niutun.jpg">
+            <circle cx="480" cy="340" r="8" fill="#f39c12" class="marker-dot" />
+            <circle cx="480" cy="340" r="14" fill="none" stroke="#f39c12" stroke-width="2" class="marker-pulse" />
+            <text x="495" y="345" fill="#333" font-size="12" font-family="Noto Sans SC" font-weight="600">牛屯镇</text>
+          </g>
+        </svg>
+        <!-- 地图弹窗 -->
+        <div class="map-popup" id="mapPopup">
+          <div class="popup-img"><img id="popupImg" src="" alt="" /></div>
+          <div class="popup-body">
+            <h4 id="popupTitle"></h4>
+            <p id="popupDesc"></p>
+          </div>
+          <button class="popup-close" id="popupClose"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+      <!-- 地点列表 -->
+      <div class="map-legend">
+        <h4><i class="fas fa-map-signs"></i> 推荐打卡</h4>
+        <ul>
+          <li><span style="background:#e74c3c"></span>道口古镇 — 运河商埠</li>
+          <li><span style="background:#e67e22"></span>明福寺塔 — 千年古塔</li>
+          <li><span style="background:#9b59b6"></span>欧阳书院 — 文脉传承</li>
+          <li><span style="background:#27ae60"></span>慈周寨年画村 — 非遗匠心</li>
+          <li><span style="background:#f39c12"></span>牛屯镇 — 火烧飘香</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>滑县印象</h3>
+        <p>中原腹地 · 千年古县</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">印象首页</a>
+        <a href="#culture">文化解码</a>
+        <a href="#explore">探访实录</a>
+        <a href="#products">风物档案</a>
+        <a href="#map">互动地图</a>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 滑县印象旅游网站 · 探索中原古韵</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button id="backToTop" class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
